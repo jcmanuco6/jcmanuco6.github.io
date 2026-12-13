@@ -29,6 +29,15 @@ I am a **Geospatial Data Specialist** with a track record of deploying scalable 
 
 <div class="grid cards" markdown>
 
+-   :material-water-alert-outline:{ .lg .middle } **Maui County H3 Flood Exposure**
+
+    ---
+
+    FEMA and sea level rise zones translated into assessed-value exposure
+    for 51,243 parcels, mapped on an H3 hexagon grid.
+
+    [:octicons-arrow-right-24: Case study](projects/maui-h3-flood-exposure.md)
+
 -   :material-office-building-outline:{ .lg .middle } **3D Cadastral Digital Twin & Cloud Pipeline**
 
     ---

@@ -45,6 +45,7 @@ extra_javascript:
 nav:
   - Home: index.md
   - Projects:
+      - Maui County H3 Flood Exposure: projects/maui-h3-flood-exposure.md
       - 3D Cadastral Digital Twin & Cloud Pipeline: projects/cadastral-3d-pipeline.md
       - Cadastral Mapping Automation Guide (POC): projects/cadastral-mapbook-automation.md
       - Maui Commute Traffic Hotspot Analyzer: projects/maui-traffic-hotspot.md
@@ -53,6 +54,7 @@ nav:
       - Wetlands Dataset Optimization & Web Publishing: projects/wetlands-optimization.md
   - Demos:
       - CesiumJS Bootcamp Viewer: demos/cesium-session1/index.html
+      - Maui H3 Flood Risk (PyDeck): demos/maui-h3-flood/index.html
   - Resume: cv/Joan_Colon_CV_MM11_RE.pdf
   - Certifications: certifications/index.md
   - Contact: contact.md
