@@ -28,17 +28,15 @@ hide:
 
 <h2 id="problem-statement">Problem Statement</h2>
 
-Flood maps show where water can reach; they do not show what is at stake. This project converts Maui County's FEMA Special Flood Hazard Areas into a financial measure: $4.24 billion in assessed land and building value sits inside the 1% annual chance floodplain. Expressing exposure as assessed value lets insurers, lenders and public agencies rank areas by what a flood would put at risk, compare places on a single scale, and track how that figure changes as flood maps and valuations are updated.
+Flood maps show where water can reach — not what's at stake. This project converts Maui County's FEMA flood zones into a dollar figure: $4.24B in assessed property value sits inside today's 1% annual-chance floodplain.
 
-A further $1.78 billion in assessed value lies outside current FEMA flood zones but inside the State of Hawaii's 3.2 ft sea level rise exposure area. Because these properties fall outside the Special Flood Hazard Area, federally backed mortgages on them carry no flood insurance requirement, and current maps do not flag them for permitting or capital planning. This is exposure that is largely unpriced today. The figure identifies where coverage gaps, future map revisions and adaptation investment are most likely to converge, and gives planners a bounded number to work from rather than a general warning.
-
-The pipeline pulls public parcel, FEMA National Flood Hazard Layer and sea level rise data from state and federal ArcGIS REST services for Maui, Molokaʻi and Lānaʻi, covering 51,243 parcels. Each parcel is reduced to a single interior point, computed in UTM zone 4N, and spatially joined to the hazard polygons. A parcel that crosses a zone boundary or a hexagon edge is therefore counted once, not split or duplicated. Flagged values are aggregated to H3 resolution 9 hexagons (about 0.1 km² each), a uniform grid that allows direct cell-by-cell comparison across islands. Values are county assessments, not market or replacement cost, and a parcel is counted in full when its interior point falls inside a zone.
+A further $1.78B sits outside FEMA's current boundary but inside Hawaii's 3.2 ft sea-level-rise zone — value with no flood-insurance mandate and no flag on today's maps. That gap is the finding most flood-risk portfolios don't surface.
 
 </div>
 
 <div class="case-section">
 <h2 id="data-technical-architecture">Data &amp; Technical Architecture</h2>
-<p><strong>Data sources:</strong> Hawaii statewide parcels, the FEMA National Flood Hazard Layer, and the State of Hawaii 3.2 ft sea level rise area.</p>
+<p>51,243 Maui County parcels, each reduced to one interior point and spatially joined to the FEMA and SLR layers (not hexagon-to-zone, which double-counts edge parcels), then rolled up to H3 resolution-9 hexagons for a uniform grid across Maui, Molokaʻi and Lānaʻi. Figures are county-assessed value, not market price.</p>
 <div class="wf-stepper" data-single="false">
   <div class="wf-stepper__head">
     <p class="wf-stepper__intro">Follow the process. Expand a step for the details.</p>
