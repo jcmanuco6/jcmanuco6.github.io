@@ -16,7 +16,7 @@ hide:
 
 [:fontawesome-brands-github: github.com/jcmanuco6](https://github.com/jcmanuco6){ .contact-row target="_blank" rel="noopener" }
 
-[:material-file-download-outline: Download resume (PDF)](cv/Joan_Colon_CV_MM11_RE.pdf){ .contact-row }
+[:material-file-download-outline: Download resume (PDF)](cv/Joan_Colon_Resume_Geospatial_Data_Engineer_2612.pdf){ .contact-row }
 
 </div>
 

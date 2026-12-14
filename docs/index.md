@@ -16,7 +16,7 @@ hide:
 <p class="hero-intro">Building automated pipelines, scalable databases, and 3D web tools to make complex spatial data work.</p>
 
 [Explore my work →](#projects){ .md-button .md-button--primary .hero-cta }
-[Resume](cv/Joan_Colon_CV_MM11_RE.pdf){ .md-button .hero-cta }
+[Resume](cv/Joan_Colon_Resume_Geospatial_Data_Engineer_2612.pdf){ .md-button .hero-cta }
 
 </div>
 </div>
