@@ -88,7 +88,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#maui-h3-flood-risk-parcel-value-exposure" class="md-skip">
+        <a href="#maui-county-property-exposure-flood-zones-and-sea-level-rise" class="md-skip">
           Skip to content
         </a>
       
@@ -720,10 +720,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#problem-statement" class="md-nav__link">
+  <a href="#core-question" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Problem Statement
+        Core Question
       
     </span>
   </a>
@@ -731,10 +731,71 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#results-impact" class="md-nav__link">
+  <a href="#data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Results &amp; Impact
+        Data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#h3-indexing-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H3 Indexing Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="H3 Indexing Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-a-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why a grid
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-resolution-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why resolution 9
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-one-interior-point-per-parcel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why one interior point per parcel
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#outputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outputs
       
     </span>
   </a>
@@ -746,6 +807,17 @@
     <span class="md-ellipsis">
       
         Limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
       
     </span>
   </a>
@@ -851,7 +923,7 @@
   <span class="md-ellipsis">
     
   
-    Maui H3 Flood Risk (PyDeck)
+    Maui H3 Flood Risk (deck.gl)
   
 
     
@@ -982,10 +1054,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#problem-statement" class="md-nav__link">
+  <a href="#core-question" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Problem Statement
+        Core Question
       
     </span>
   </a>
@@ -993,10 +1065,71 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#results-impact" class="md-nav__link">
+  <a href="#data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Results &amp; Impact
+        Data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#h3-indexing-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H3 Indexing Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="H3 Indexing Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-a-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why a grid
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-resolution-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why resolution 9
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-one-interior-point-per-parcel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why one interior point per parcel
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#outputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outputs
       
     </span>
   </a>
@@ -1008,6 +1141,17 @@
     <span class="md-ellipsis">
       
         Limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
       
     </span>
   </a>
@@ -1034,29 +1178,73 @@
 
 
 <div class="project-hero">
-<h1 id="maui-h3-flood-risk-parcel-value-exposure">Maui H3 Flood Risk: Parcel Value Exposure</h1>
-<p class="project-subtitle"><strong>Independent Case Study.</strong> Translating FEMA and Sea Level Rise zones into financial exposure for 51,243 parcels.</p>
+<h1 id="maui-county-property-exposure-flood-zones-and-sea-level-rise">Maui County Property Exposure: Flood Zones and Sea Level Rise</h1>
+<p class="project-subtitle"><strong>Independent Case Study.</strong> A property risk and exposure study of county-assessed value in Maui County's 1% annual chance flood zones and 3.2 ft sea level rise area.</p>
 <ul class="chips">
 <li>Python</li>
 <li>GeoPandas</li>
 <li>H3</li>
-<li>PyDeck</li>
+<li>deck.gl</li>
 </ul>
 </div>
 <nav class="section-nav">
-<a href="#problem-statement">Problem Statement</a>
-<a href="#data-technical-architecture">Data &amp; Technical Architecture</a>
-<a href="#results-impact">Results &amp; Impact</a>
+<a href="#core-question">Core Question</a>
+<a href="#data">Data</a>
+<a href="#h3-indexing-architecture">H3 Architecture</a>
+<a href="#outputs">Outputs</a>
+<a href="#limits">Limits</a>
+<a href="#next-steps">Next Steps</a>
 </nav>
 
 <div class="case-section">
-<h2 id="problem-statement">Problem Statement</h2>
-<p>Flood maps show where water can reach — not what's at stake. This project converts Maui County's FEMA flood zones into a dollar figure: $4.24B in assessed property value sits inside today's 1% annual-chance floodplain.</p>
-<p>A further $1.78B sits outside FEMA's current boundary but inside Hawaii's 3.2 ft sea-level-rise zone — value with no flood-insurance mandate and no flag on today's maps. That gap is the finding most flood-risk portfolios don't surface.</p>
+<h2 id="core-question">Core Question</h2>
+<p>How much county-assessed property value in Maui County sits in FEMA 1% annual chance flood zones, and how much more is exposed under 3.2 ft of sea level rise?</p>
+<p><strong>Problem.</strong> Parcel values, flood zones and the sea level rise area are published as three separate layers. None of them alone answers the question.</p>
+<p><strong>Approach.</strong> I flag every parcel against both hazard layers, keep the two flags separate, and count value as newly exposed only when a parcel is inside the sea level rise area and outside today's 1% zones.</p>
 </div>
 <div class="case-section">
-<h2 id="data-technical-architecture">Data &amp; Technical Architecture</h2>
-<p>51,243 Maui County parcels, each reduced to one interior point and spatially joined to the FEMA and SLR layers (not hexagon-to-zone, which double-counts edge parcels), then rolled up to H3 resolution-9 hexagons for a uniform grid across Maui, Molokaʻi and Lānaʻi. Figures are county-assessed value, not market price.</p>
+<h2 id="data">Data</h2>
+<p>All three layers are public ArcGIS REST services, queried for Maui, Molokaʻi and Lānaʻi and saved as GeoParquet.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Used for</th>
+<th>License and use notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geodata.hawaii.gov/arcgis/rest/services/ParcelsZoning/MapServer/30">Maui County Parcels</a>, geodata.hawaii.gov</td>
+<td>Parcel polygons, land and building value</td>
+<td>Credit: County of Maui; Hawaii Statewide GIS Program. Not survey grade; attributes are for assessment purposes only. No open license stated. <a href="https://files.hawaii.gov/dbedt/op/gis/data/niparcels.pdf">Metadata</a></td>
+</tr>
+<tr>
+<td><a href="https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28">FEMA NFHL Flood Hazard Zones</a></td>
+<td>1% annual chance zones</td>
+<td>No license or attribution requirement stated on the layer. Credit: FEMA</td>
+</tr>
+<tr>
+<td><a href="https://geodata.hawaii.gov/arcgis/rest/services/Climate/MapServer/45">Sea Level Rise Exposure Area, 3.2 ft</a></td>
+<td>Sea level rise flag</td>
+<td>Credit: SOEST, UH CGG, PacIOOS, Tetra Tech, Inc. No open license stated; <a href="https://www.pacioos.hawaii.edu/shoreline/slr-hawaii/">PacIOOS</a> places the risk of use on the user</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="case-section">
+<h2 id="h3-indexing-architecture">H3 Indexing Architecture</h2>
+<h3 id="why-a-grid">Why a grid</h3>
+<p><strong>Problem.</strong> Parcels differ widely in size and shape, so a parcel map is hard to compare from one place to another.</p>
+<p><strong>My choice.</strong> I roll parcel points up to H3 cells, which are close to equal in area. The hazard test happens on parcels first; H3 only aggregates the results.</p>
+<h3 id="why-resolution-9">Why resolution 9</h3>
+<p>A resolution 9 cell averages about 0.1 km². I chose it as a middle ground: fine enough to keep shoreline clusters apart from parcels farther inland, coarse enough to draw the county as 4,963 cells in one browser map.</p>
+<h3 id="why-one-interior-point-per-parcel">Why one interior point per parcel</h3>
+<p><strong>Problem.</strong> A zone boundary often cuts through a parcel, and the parcel layer gives one value for the whole polygon. It does not say where on the land that value sits.</p>
+<p><strong>The options.</strong> The point rule counts a parcel's full value only if its interior point is inside the zone. Any-touch counts every one of those parcels and also every parcel a zone only clips, so it can never come out lower. Area weighting gives partial credit for any overlap, including parcels whose point falls outside the zone; I have not yet run area weighting in the repo, so I don't report a figure for it.</p>
+<p><strong>My choice.</strong> I use the point rule. Each parcel gets exactly one answer per hazard and lands in one cell, no value is split or counted twice, and I do not have to assume value is spread evenly over the land. The cost: a parcel with structures inside a zone and its point outside is missed, and the reverse is counted in full.</p>
+</div>
+<div class="case-section">
 <div class="wf-stepper" data-single="false">
   <div class="wf-stepper__head">
     <p class="wf-stepper__intro">Follow the process. Expand a step for the details.</p>
@@ -1072,7 +1260,7 @@
         <h3 class="wf-card__title">Fetch</h3>
         <div class="wf-card__panel" id="wf-p1" aria-hidden="true">
           <div class="wf-card__panel-inner">
-            <p>A Python script pages through the ArcGIS REST services for Hawaii parcels, the FEMA National Flood Hazard Layer, and the State of Hawaii 3.2 ft sea level rise area, then saves each layer as GeoParquet.</p>
+            <p>A Python script pages through the three services and saves each layer as GeoParquet.</p>
           </div>
         </div>
         <button type="button" class="wf-toggle" aria-expanded="false" aria-controls="wf-p1"><span class="wf-toggle__label">Details</span> <span class="wf-toggle__icon" aria-hidden="true">+</span></button>
@@ -1087,7 +1275,7 @@
         <h3 class="wf-card__title">Flag Parcels</h3>
         <div class="wf-card__panel" id="wf-p2" aria-hidden="true">
           <div class="wf-card__panel-inner">
-            <p>Each parcel is reduced to one representative point carrying its assessed value (land plus building). Points are flagged as inside a FEMA Special Flood Hazard Area, inside the 3.2 ft sea level rise area, or newly exposed, meaning inside the sea level rise area but outside today's FEMA zones.</p>
+            <p>One interior point per parcel carries land plus building value. The point is flagged for FEMA 1% zones, the 3.2 ft area, and newly exposed.</p>
           </div>
         </div>
         <button type="button" class="wf-toggle" aria-expanded="false" aria-controls="wf-p2"><span class="wf-toggle__label">Details</span> <span class="wf-toggle__icon" aria-hidden="true">+</span></button>
@@ -1102,7 +1290,7 @@
         <h3 class="wf-card__title">H3 Resolution 9 Rollup</h3>
         <div class="wf-card__panel" id="wf-p3" aria-hidden="true">
           <div class="wf-card__panel-inner">
-            <p>Parcel points are indexed to H3 resolution 9 hexagons, and parcel counts and assessed value are summed per cell, in total and for each flag, so exposure can be compared cell by cell.</p>
+            <p>Points are indexed to resolution 9. Each cell sums parcel rows and value, FEMA zone rows and value, sea level rise value, and newly exposed value.</p>
           </div>
         </div>
         <button type="button" class="wf-toggle" aria-expanded="false" aria-controls="wf-p3"><span class="wf-toggle__label">Details</span> <span class="wf-toggle__icon" aria-hidden="true">+</span></button>
@@ -1114,10 +1302,10 @@
           <span class="wf-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 15l2 2 4-4"/></svg></span>
           <span class="wf-card__index">04</span>
         </div>
-        <h3 class="wf-card__title">PyDeck Map</h3>
+        <h3 class="wf-card__title">Flat H3 Map</h3>
         <div class="wf-card__panel" id="wf-p4" aria-hidden="true">
           <div class="wf-card__panel-inner">
-            <p>A PyDeck H3 hexagon layer renders the result on a free CARTO basemap: hexagon height shows assessed value in FEMA zones, and color shows the FEMA share of each cell's value. Tooltips list parcels, assessed value, value in FEMA zones and newly exposed value.</p>
+            <p>Each cell is colored by the share of its value in FEMA 1% zones, and cells with newly exposed parcels are outlined. A summary panel and three totals sit below the map.</p>
           </div>
         </div>
         <button type="button" class="wf-toggle" aria-expanded="false" aria-controls="wf-p4"><span class="wf-toggle__label">Details</span> <span class="wf-toggle__icon" aria-hidden="true">+</span></button>
@@ -1128,15 +1316,73 @@
 </div>
 
 <div class="case-section">
-<h2 id="results-impact">Results &amp; Impact</h2>
-<ul>
-<li>Analyzed 51,243 parcels across Maui, Molokaʻi and Lānaʻi.</li>
-<li>$4,236,205,200 of assessed value sits inside FEMA flood zones.</li>
-<li>$1,777,962,400 of assessed value is newly exposed at 3.2 ft of sea level rise, outside today's FEMA zones.</li>
-</ul>
+<h2 id="outputs">Outputs</h2>
+<p>$4,236,205,200 of county-assessed value sits in FEMA 1% annual chance zones. A further $1,777,962,400 is inside the 3.2 ft area and outside those zones.</p>
+<table>
+<thead>
+<tr>
+<th>Slice</th>
+<th style="text-align: right;">Parcel rows</th>
+<th style="text-align: right;">County-assessed value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total analyzed</td>
+<td style="text-align: right;">51,243</td>
+<td style="text-align: right;">$72,855,633,200</td>
+</tr>
+<tr>
+<td>In FEMA 1% zones (A, AE, AH, AO, V, VE)</td>
+<td style="text-align: right;">3,191</td>
+<td style="text-align: right;">$4,236,205,200</td>
+</tr>
+<tr>
+<td>In 3.2 ft SLR Exposure Area</td>
+<td style="text-align: right;">1,302</td>
+<td style="text-align: right;">$2,939,310,300</td>
+</tr>
+<tr>
+<td>Of those, also in FEMA zones</td>
+<td style="text-align: right;">826</td>
+<td style="text-align: right;">$1,161,347,900</td>
+</tr>
+<tr>
+<td>Of those, outside FEMA zones (newly exposed)</td>
+<td style="text-align: right;">476</td>
+<td style="text-align: right;">$1,777,962,400</td>
+</tr>
+</tbody>
+</table>
+<p>H3 rollup: 4,963 resolution 9 cells.</p>
+<iframe class="map-frame" height="600" src="/demos/maui-h3-flood/" style="border:none; border-radius: 8px;" width="100%"></iframe>
+</div>
+<div class="case-section">
 <h2 id="limits">Limits</h2>
-<p>Values are assessed values, not market value.</p>
-<iframe height="600" src="/demos/maui-h3-flood/" style="border:none; border-radius: 8px;" width="100%"></iframe>
+<ul>
+<li>Assessed value is not market value.</li>
+<li>Values are gross land plus building. Exemptions are not subtracted.</li>
+<li>One point per parcel.</li>
+<li>One sea level rise scenario, 3.2 ft.</li>
+<li>The sea level rise layer is not flooding alone. On Maui island it combines passive flooding, annual high wave flooding and coastal erosion. On Molokaʻi and Lānaʻi it models passive flooding only.</li>
+<li>Counts are parcel rows. 7 rows repeat a TMK, and those repeats carry $0.</li>
+<li>The fetch step drops rows with identical geometry, so stacked condo units may be undercounted.</li>
+<li>The parcel layer is dated April 15, 2026 and was fetched December 12, 2026. The service listed 51,245 records on December 15, 2026.</li>
+<li>29 invalid FEMA polygons were not repaired.</li>
+<li>There is no building-level damage model.</li>
+<li>104 of the 476 newly exposed parcels are assessed at $0, so the $1.78B comes from the other 372.</li>
+</ul>
+</div>
+<div class="case-section">
+<h2 id="next-steps">Next Steps</h2>
+<ul>
+<li>Reconcile the two-record gap: order the paged queries and deduplicate on record ID instead of geometry.</li>
+<li>Repair the invalid FEMA polygons and compare totals.</li>
+<li>Add area-weighted and any-touch runs to the repo so the join rule choice can be checked.</li>
+<li>Run the 0.5, 1.1 and 2.0 ft scenarios.</li>
+<li>Report 0.2% annual chance zones separately.</li>
+<li>Show value net of exemptions beside gross value.</li>
+</ul>
 </div>
 
 
