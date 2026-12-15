@@ -43,6 +43,13 @@
   padding: 0;
 }
 
+/* Flood map frame: tall enough on wide screens to show the panel and totals */
+@media screen and (min-width: 60em) {
+  .md-typeset iframe.map-frame {
+    height: 1050px;
+  }
+}
+
 /* ---- Subtitle ---- */
 .project-subtitle {
   font-size: 0.95rem;

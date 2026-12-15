@@ -56,7 +56,7 @@ nav:
       - Maui County H3 Flood Exposure: projects/maui-h3-flood-exposure.md
   - Demos:
       - CesiumJS Bootcamp Viewer: demos/cesium-session1/index.html
-      - Maui H3 Flood Risk (PyDeck): demos/maui-h3-flood/index.html
+      - Maui H3 Flood Risk (deck.gl): demos/maui-h3-flood/index.html
   - Resume: cv/Joan_Colon_Resume_Geospatial_Data_Engineer_2612.pdf
   - Certifications: certifications/index.md
   - Contact: contact.md

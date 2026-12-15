@@ -119,13 +119,13 @@ hide:
 
     **Independent Case Study**
 
-    Translating FEMA and Sea Level Rise zones into financial exposure for 51,243 parcels.
+    Independent study of county-assessed value in Maui County flood zones and the 3.2 ft sea level rise area.
 
     <ul class="chips">
     <li>Python</li>
     <li>GeoPandas</li>
     <li>H3</li>
-    <li>PyDeck</li>
+    <li>deck.gl</li>
     </ul>
 
     [:octicons-arrow-right-24: View case study](maui-h3-flood-exposure.md)
