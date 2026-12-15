@@ -24,7 +24,7 @@ hide:
 <a href="#h3-indexing-architecture">H3 Architecture</a>
 <a href="#outputs">Outputs</a>
 <a href="#limits">Limits</a>
-<a href="#next-steps">Next Steps</a>
+<a href="#possible-extensions">Possible Extensions</a>
 </nav>
 
 <div class="case-section" markdown>
@@ -174,7 +174,7 @@ H3 rollup: 4,963 resolution 9 cells.
 
 - Assessed value is not market value.
 - Values are gross land plus building. Exemptions are not subtracted.
-- One point per parcel.
+- Each parcel is placed by one point inside it.
 - One sea level rise scenario, 3.2 ft.
 - The sea level rise layer is not flooding alone. On Maui island it combines passive flooding, annual high wave flooding and coastal erosion. On Molokaʻi and Lānaʻi it models passive flooding only.
 - Counts are parcel rows. 7 rows repeat a TMK, and those repeats carry $0.
@@ -188,13 +188,10 @@ H3 rollup: 4,963 resolution 9 cells.
 
 <div class="case-section" markdown>
 
-## Next Steps { #next-steps }
+## Possible Extensions { #possible-extensions }
 
-- Reconcile the two-record gap: order the paged queries and deduplicate on record ID instead of geometry.
-- Repair the invalid FEMA polygons and compare totals.
-- Add area-weighted and any-touch runs to the repo so the join rule choice can be checked.
-- Run the 0.5, 1.1 and 2.0 ft scenarios.
-- Report 0.2% annual chance zones separately.
-- Show value net of exemptions beside gross value.
+- The 0.5, 1.1 and 2.0 ft sea level rise scenarios could be run.
+- Value net of exemptions could be shown beside gross value.
+- The invalid FEMA polygons could be repaired and the totals compared.
 
 </div>
