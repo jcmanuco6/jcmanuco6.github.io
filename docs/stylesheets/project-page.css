@@ -37,6 +37,12 @@
   color: var(--md-default-fg-color);
 }
 
+/* Chips inside overview cards: align with the card text */
+.md-typeset .grid.cards ul.chips {
+  margin-left: 0;
+  padding: 0;
+}
+
 /* ---- Subtitle ---- */
 .project-subtitle {
   font-size: 0.95rem;

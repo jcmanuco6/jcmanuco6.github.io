@@ -41,6 +41,14 @@ hide:
 
     <span class="cert-meta">Universidad Politécnica de Madrid · November 2026</span>
 
+-   <a href="../assets/img/certifications/intro-to-geopandas-certificate.jpeg" target="_blank">
+      <img src="../assets/img/certifications/intro-to-geopandas-certificate.jpeg" alt="Intro to GeoPandas certificate" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px 8px 0 0;">
+    </a>
+
+    **Intro to GeoPandas**
+
+    <span class="cert-meta">Matt Forrest · December 2026</span>
+
 </div>
 
 ## In Progress

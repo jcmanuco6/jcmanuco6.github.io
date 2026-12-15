@@ -29,15 +29,6 @@ I am a **Geospatial Data Specialist** with a track record of deploying scalable 
 
 <div class="grid cards" markdown>
 
--   :material-water-alert-outline:{ .lg .middle } **Maui County H3 Flood Exposure**
-
-    ---
-
-    FEMA and sea level rise zones translated into assessed-value exposure
-    for 51,243 parcels, mapped on an H3 hexagon grid.
-
-    [:octicons-arrow-right-24: Case study](projects/maui-h3-flood-exposure.md)
-
 -   :material-office-building-outline:{ .lg .middle } **3D Cadastral Digital Twin & Cloud Pipeline**
 
     ---
@@ -61,6 +52,8 @@ I am a **Geospatial Data Specialist** with a track record of deploying scalable 
 
     ---
 
+    **Independent Case Study**
+
     TomTom traffic flow + OSMnx road networks, fused to flag the worst AM
     spillback intersections on the Kula → Kahului commute, free-tier only.
 
@@ -79,10 +72,7 @@ I am a **Geospatial Data Specialist** with a track record of deploying scalable 
 
     ---
 
-    LiDAR point cloud &rarr; mesh &rarr; web-ready 3D Tileset. Photogrammetry
-    and building footprint extraction for as-built documentation.
-
-    <!-- TODO: real project details -->
+    Deep learning land cover classification of drone and satellite imagery to map human activity and recreation pressure on Puerto Rico's coast.
 
     [:octicons-arrow-right-24: Case study](projects/reality-capture.md)
 
@@ -95,6 +85,17 @@ I am a **Geospatial Data Specialist** with a track record of deploying scalable 
     attribute integrity.
 
     [:octicons-arrow-right-24: Case study](projects/wetlands-optimization.md)
+
+-   :material-water-alert-outline:{ .lg .middle } **Maui County H3 Flood Exposure**
+
+    ---
+
+    **Independent Case Study**
+
+    FEMA and sea level rise zones translated into assessed-value exposure
+    for 51,243 parcels, mapped on an H3 hexagon grid.
+
+    [:octicons-arrow-right-24: Case study](projects/maui-h3-flood-exposure.md)
 
 </div>
 

@@ -29,6 +29,7 @@ theme:
     - navigation.top
     - navigation.tabs
     - navigation.sections
+    - navigation.indexes
     - content.code.copy
     - toc.follow
 
@@ -45,13 +46,14 @@ extra_javascript:
 nav:
   - Home: index.md
   - Projects:
-      - Maui County H3 Flood Exposure: projects/maui-h3-flood-exposure.md
+      - projects/index.md
       - 3D Cadastral Digital Twin & Cloud Pipeline: projects/cadastral-3d-pipeline.md
       - Cadastral Mapping Automation Guide (POC): projects/cadastral-mapbook-automation.md
       - Maui Commute Traffic Hotspot Analyzer: projects/maui-traffic-hotspot.md
       - CRIM Cadastral Portal: projects/crim-cadastral-portal.md
       - Reality Capture Workflow: projects/reality-capture.md
       - Wetlands Dataset Optimization & Web Publishing: projects/wetlands-optimization.md
+      - Maui County H3 Flood Exposure: projects/maui-h3-flood-exposure.md
   - Demos:
       - CesiumJS Bootcamp Viewer: demos/cesium-session1/index.html
       - Maui H3 Flood Risk (PyDeck): demos/maui-h3-flood/index.html
