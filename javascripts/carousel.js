@@ -64,7 +64,8 @@
   }
 
   var zoom;
-  function openZoom(img) {
+  // full = show at natural size and pan, for diagrams with small text
+  function openZoom(img, full) {
     if (!zoom) {
       zoom = document.createElement("dialog");
       zoom.className = "carousel-zoom";
@@ -75,11 +76,18 @@
     var big = zoom.querySelector("img");
     big.src = img.currentSrc || img.src;
     big.alt = img.alt;
+    zoom.classList.toggle("carousel-zoom--full", Boolean(full));
     zoom.showModal();
   }
 
   function initAll() {
     document.querySelectorAll(".carousel").forEach(initCarousel);
+    // Single images outside a carousel: <img class="zoomable">
+    document.querySelectorAll("img.zoomable").forEach(function (img) {
+      if (img.dataset.ready) return;
+      img.dataset.ready = "true";
+      img.addEventListener("click", function () { openZoom(img, true); });
+    });
   }
 
   if (window.document$ && typeof window.document$.subscribe === "function") {

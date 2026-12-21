@@ -279,3 +279,43 @@
   .wf-toggle__icon,
   .wf-card { transition: none; }
 }
+
+/* ---------- Opt-in: .wf-stepper--stack, for steppers with 5+ steps ---------- */
+/* Cards may shrink to share a wide row; below 76.25em they stack. */
+.md-typeset .wf-stepper--stack ol.wf-steps > li.wf-step { min-width: 0; }
+
+@media screen and (max-width: 76.1875em) {
+  .wf-stepper.wf-stepper--stack { --wf-gap: 1.5rem; padding: 1rem; }
+
+  .md-typeset .wf-stepper--stack ol.wf-steps {
+    flex-direction: column;
+    align-items: stretch;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .wf-stepper--stack .wf-card { min-height: 0; }
+
+  .wf-stepper--stack .wf-step:not(:last-child)::after {
+    top: 100%;
+    left: calc(var(--wf-anchor) - 1px);
+    width: 0;
+    height: var(--wf-gap);
+    border-top: 0;
+    border-left: 2px dotted var(--wf-line);
+  }
+
+  .wf-stepper--stack .wf-step:not(:last-child)::before {
+    top: 100%;
+    left: calc(var(--wf-anchor) - var(--wf-dot) / 2);
+  }
+
+  .wf-stepper--stack.is-playing .wf-step:not(:last-child)::before {
+    animation-name: wf-flow-y;
+  }
+}
+
+/* Wide row: tighter cards so long titles do not break mid-word */
+@media screen and (min-width: 76.25em) {
+  .wf-stepper.wf-stepper--stack { --wf-gap: 1rem; --wf-pad: 0.7rem; }
+}
