@@ -27,21 +27,22 @@ hide:
 
     [:octicons-arrow-right-24: View case study](cadastral-3d-pipeline.md)
 
--   :material-database-arrow-right-outline:{ .lg .middle } **Cadastral Mapping Automation Guide (POC)**
+-   :material-clipboard-check-outline:{ .lg .middle } **REDCap to GIS: Environmental Health Inspections Pipeline**
 
     ---
 
-    Automating bulk parcel mapbook production in ArcGIS Pro with ArcPy, from a Parquet parcel fabric to a multi-page PDF map series.
+    Python ETL from REDCap to PostGIS and an interactive map of 520 equipment inspections in Puerto Rico.
 
     <ul class="chips">
-    <li>ArcPy</li>
-    <li>ArcGIS Pro</li>
-    <li>Map Series</li>
-    <li>Parcel Fabric</li>
-    <li>Cadastral Mapping</li>
+    <li>Python</li>
+    <li>PyCap</li>
+    <li>GeoPandas</li>
+    <li>PostGIS</li>
+    <li>Streamlit</li>
+    <li>pydeck</li>
     </ul>
 
-    [:octicons-arrow-right-24: View case study](cadastral-mapbook-automation.md)
+    [:octicons-arrow-right-24: View case study](redcap-gis-pipeline.md)
 
 -   :material-traffic-light:{ .lg .middle } **Maui Commute Traffic Hotspot Analyzer**
 

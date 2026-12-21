@@ -39,14 +39,13 @@ I am a **Geospatial Data Specialist** with a track record of deploying scalable 
 
     [:octicons-arrow-right-24: Case study](projects/cadastral-3d-pipeline.md)
 
--   :material-database-arrow-right-outline:{ .lg .middle } **Cadastral Mapping Automation Guide (POC)**
+-   :material-clipboard-check-outline:{ .lg .middle } **REDCap to GIS: Environmental Health Inspections Pipeline**
 
     ---
 
-    Containerized spatial ETL pipeline automating field inspection data
-    from API to ArcGIS Online hosted feature services.
+    Python ETL from REDCap to PostGIS and an interactive map of 520 equipment inspections in Puerto Rico.
 
-    [:octicons-arrow-right-24: Case study](projects/cadastral-mapbook-automation.md)
+    [:octicons-arrow-right-24: Case study](projects/redcap-gis-pipeline.md)
 
 -   :material-traffic-light:{ .lg .middle } **Maui Commute Traffic Hotspot Analyzer**
 

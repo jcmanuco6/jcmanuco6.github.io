@@ -60,6 +60,14 @@
   object-fit: contain;
 }
 
+/* Single zoomable image (diagrams): opens at natural size, scroll to pan */
+.md-typeset img.zoomable { cursor: zoom-in; }
+.carousel-zoom--full { overflow: auto; }
+.carousel-zoom.carousel-zoom--full img {
+  max-width: none;
+  max-height: none;
+}
+
 /* Prev / next arrows */
 .carousel__btn {
   position: absolute;

@@ -48,7 +48,7 @@ nav:
   - Projects:
       - projects/index.md
       - 3D Cadastral Digital Twin & Cloud Pipeline: projects/cadastral-3d-pipeline.md
-      - Cadastral Mapping Automation Guide (POC): projects/cadastral-mapbook-automation.md
+      - REDCap to GIS Inspections Pipeline: projects/redcap-gis-pipeline.md
       - Maui Commute Traffic Hotspot Analyzer: projects/maui-traffic-hotspot.md
       - CRIM Cadastral Portal: projects/crim-cadastral-portal.md
       - Reality Capture Workflow: projects/reality-capture.md
